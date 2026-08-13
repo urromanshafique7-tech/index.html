@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSCORP INDUSTRIES | Employee Verification Portal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        body {
+            background-color: #050b08;
+            color: #00ffad;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+        .container {
+            width: 100%;
+            max-width: 420px;
+            background: rgba(10, 25, 18, 0.9);
+            border: 2px solid #00ffad;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 0 25px rgba(0, 255, 173, 0.3);
+            text-align: center;
+            position: relative;
+        }
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 5px;
+            color: #ffffff;
+            margin-bottom: 5px;
+            text-shadow: 0 0 10px #00ffad;
+        }
+        .sub-logo {
+            font-size: 10px;
+            letter-spacing: 3px;
+            color: #888;
+            margin-bottom: 20px;
+        }
+        .status-badge {
+            background: rgba(0, 255, 173, 0.15);
+            border: 1px solid #00ffad;
+            color: #00ffad;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px rgba(0, 255, 173, 0.2);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 5px rgba(0, 255, 173, 0.4); }
+            50% { box-shadow: 0 0 15px rgba(0, 255, 173, 0.8); }
+            100% { box-shadow: 0 0 5px rgba(0, 255, 173, 0.4); }
+        }
+        .details-box {
+            text-align: left;
+            background: #020604;
+            border: 1px solid rgba(0, 255, 173, 0.3);
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+        .details-box span {
+            color: #ffffff;
+            font-weight: bold;
+        }
+        .card-preview {
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid #00ffad;
+            margin-top: 10px;
+            box-shadow: 0 0 15px rgba(0, 255, 173, 0.2);
+        }
+        .footer {
+            margin-top: 15px;
+            font-size: 10px;
+            color: #555;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="logo">OSCORP</div>
+    <div class="sub-logo">INDUSTRIES • SECURITY PORTAL</div>
+
+    <div class="status-badge">✓ IDENTITY VERIFIED</div>
+
+    <div class="details-box">
+        <div>EMPLOYEE NAME: <span>ROMAN</span></div>
+        <div>ID NUMBER: <span>A00473</span></div>
+        <div>DEPARTMENT: <span>GENETICS LABORATORY</span></div>
+        <div>CLEARANCE: <span>LEVEL 4 ACCESS</span></div>
+        <div>LOCATION: <span>TOWER 1 - MANHATTAN</span></div>
+    </div>
+
+    <div style="font-size: 11px; color: #888; margin-bottom: 8px;">DIGITAL ID BADGE CREDENTIAL:</div>
+    <!-- Niche src mein apne card ki image ka URL ya direct screenshot link daal dena -->
+    <img class="card-preview" src="YOUR_CARD_IMAGE_URL_HERE" alt="Oscorp Staff ID Card">
+
+    <div class="footer">
+        CONFIDENTIAL • OSCORP BIOTECH SECURITY SYSTEM v4.12
+    </div>
+</div>
+
+</body>
+</html>
+
